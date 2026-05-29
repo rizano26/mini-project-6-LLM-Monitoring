@@ -1,0 +1,9 @@
+metric,variant_A (top_k=4),variant_B (top_k=6),difference,winner
+bleu,0.4074,0.3617,-0.0456,A
+rouge_l,0.4636,0.4223,-0.0413,A
+embedding_similarity,0.5164,0.489,-0.0274,A
+retrieval_hit,0.6857,0.7143,0.0286,B
+grounded,0.6857,0.7143,0.0286,B
+refusal,0.2857,0.2857,0.0,Tie
+latency_ms,5035.9714,4055.7429,-980.2286,B
+cost_idr,4.2009,5.2789,1.078,A
